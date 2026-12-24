@@ -72,6 +72,8 @@ article strong.red{color:#c8323c;font-weight:700}article mark{background:linear-
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;list-style:none;padding:0}
 .cards a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:inherit}
 .cards a:hover{border-color:var(--teal)}.cards .t{font-weight:700}.cards .d{font-size:.8rem;color:#5a6577}
+.tbl{overflow-x:auto;margin:14px 0}.tbl table{width:100%;border-collapse:collapse;background:#fff;font-size:.9rem;line-height:1.6}
+.tbl th,.tbl td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}.tbl thead th{background:#eaf4f2}.tbl tbody th{font-weight:700;min-width:6.5em}.tbl b{white-space:nowrap}.tbl small{color:#4a5670}
 footer{font-size:.8rem;color:#5a6577;text-align:center;padding:24px 16px}`;
 
 /** ページの枠（記事一覧・記事ページで共通） */
@@ -94,6 +96,7 @@ ${o.image ? `<meta property="og:image" content="${BASE}${o.image}">\n<meta prope
 <meta property="og:type" content="${o.path.startsWith("/blog/") && o.path !== "/blog/" ? "article" : "website"}">
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld).replace(/</g, "\\u003c")}</script>` : ""}
 <style>${STYLE}</style>
+<link rel="stylesheet" href="/assets/pr.css?v=1">
 </head>
 <body>
 <div class="topbar"><a href="/">📦 ${SITE}</a></div>
