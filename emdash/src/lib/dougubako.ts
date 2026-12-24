@@ -73,7 +73,7 @@ article strong.red{color:#c8323c;font-weight:700}article mark{background:linear-
 .cards a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:inherit}
 .cards a:hover{border-color:var(--teal)}.cards .t{font-weight:700}.cards .d{font-size:.8rem;color:#5a6577}
 .tbl{overflow-x:auto;margin:14px 0}.tbl table{width:100%;border-collapse:collapse;background:#fff;font-size:.9rem;line-height:1.6}
-.tbl th,.tbl td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}.tbl thead th{background:#eaf4f2}.tbl tbody th{font-weight:700;min-width:6.5em}.tbl b{white-space:nowrap}.tbl small{color:#4a5670}
+.tbl th,.tbl td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}.tbl thead th{background:#eaf4f2}.tbl tbody th{font-weight:700;min-width:6.5em}.tbl b{white-space:nowrap}.tbl.num th,.tbl.num td{padding:9px 7px;min-width:0}.tbl.num td{white-space:nowrap}.tbl small{color:#4a5670}
 footer{font-size:.8rem;color:#5a6577;text-align:center;padding:24px 16px}`;
 
 /** ページの枠（記事一覧・記事ページで共通） */
