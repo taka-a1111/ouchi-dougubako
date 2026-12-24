@@ -100,7 +100,7 @@ ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld).repl
 <main class="wrap">
 ${o.body}
 </main>
-<footer><a href="/">ツールの一覧</a>　<a href="/blog/">記事</a>　<a href="https://www.instagram.com/ouchi_dougubako/" target="_blank" rel="noopener">Instagram @ouchi_dougubako</a><br>© ${SITE}</footer>
+<footer><a href="/">ツールの一覧</a>　<a href="/blog/">記事</a>　<a href="https://www.instagram.com/ouchi_dougubako/" target="_blank" rel="noopener">Instagram @ouchi_dougubako</a><br><a href="/about/">運営者情報</a>　<a href="/privacy/">プライバシーポリシー</a>　<a href="/contact/">お問い合わせ</a><br>当サイトは広告（アフィリエイトプログラム）を掲載することがあります。広告には「PR」と表示します。<br>© ${SITE}</footer>
 </body>
 </html>`;
 }

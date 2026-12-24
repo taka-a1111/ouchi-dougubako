@@ -42,6 +42,9 @@ const PAGES: [string, string][] = [
 	["/print/otetsudai/", "2026-11-19"],
 	["/print/jikanwari/", "2026-11-19"],
 	["/blog/", "2026-11-18"],
+	["/about/", "2026-12-24"],
+	["/privacy/", "2026-12-24"],
+	["/contact/", "2026-12-24"],
 ];
 
 export const GET: APIRoute = async () => {
