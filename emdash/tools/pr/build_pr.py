@@ -62,8 +62,8 @@ PAGES = {
     "print/mokuhyo": (NOVAKID, "「やってみたいこと」に英語が入ったら「NovaKid」", "新年の目標に英語を書いたお子さんがいるご家庭向けの案内です。"),
     "print/gakunen-mokuhyo": (NOVAKID, "新しい学年で英語を始めたい方へ「NovaKid」", "新学年に合わせて習い事を考えているご家庭向けの案内です。"),
 }
-BUILD_TAG = "2026-12-24b"
-CSS = '<!--PR-CSS--><link rel="stylesheet" href="/assets/pr.css?v=1"><!--/PR-CSS-->\n'
+BUILD_TAG = "2026-12-29a"
+CSS = '<!--PR-CSS--><link rel="stylesheet" href="/assets/pr.css?v=2"><!--/PR-CSS-->\n'
 
 
 def strip(s):

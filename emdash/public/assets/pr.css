@@ -10,3 +10,10 @@
 .pr-link img[width="320"]{max-width:100%;height:auto;border-radius:6px;vertical-align:top}
 .pr-link.text a{display:block;background:#1f7a70;color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:13px 12px}
 @media print{.pr-note,.pr-box{display:none!important}}
+
+.rel-box{background:#fff;border:1px solid #e6dccb;border-radius:12px;padding:14px 16px;margin:20px 0;line-height:1.7}
+.rel-box h2{font-size:1.05rem;line-height:1.5;margin:0 0 6px;padding:0;border:0;background:none}
+.rel-box ul{margin:0;padding-left:1.2em}
+.rel-box li{margin:6px 0;font-size:.92rem}
+.rel-box a{color:#1f7a70;font-weight:700}
+@media print{.rel-box{display:none!important}}

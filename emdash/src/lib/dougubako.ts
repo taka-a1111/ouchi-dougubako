@@ -92,11 +92,14 @@ export function layout(o: { title: string; description: string; path: string; bo
 <meta property="og:url" content="${BASE}${o.path}">
 <meta property="og:site_name" content="${SITE}">
 <meta property="og:locale" content="ja_JP">
-${o.image ? `<meta property="og:image" content="${BASE}${o.image}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">` : ""}
+<meta property="og:image" content="${BASE}${o.image ?? "/assets/ogp.jpg"}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="${o.path.startsWith("/blog/") && o.path !== "/blog/" ? "article" : "website"}">
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld).replace(/</g, "\\u003c")}</script>` : ""}
 <style>${STYLE}</style>
-<link rel="stylesheet" href="/assets/pr.css?v=1">
+<link rel="stylesheet" href="/assets/pr.css?v=2">
 </head>
 <body>
 <div class="topbar"><a href="/">📦 ${SITE}</a></div>
@@ -123,7 +126,7 @@ export function blogIndex(posts: Post[]): string {
 export function renderPost(p: Post): string {
 	const path = `/blog/${p.slug}/`;
 	const eye = p.eyecatch ? `<img class="eye" src="/blog/img/${esc(p.eyecatch)}" alt="${esc(p.eyecatch_alt || p.title)}" width="1200" height="630">` : "";
-	const jsonld = {
+	const jsonld = [{
 		"@context": "https://schema.org",
 		"@type": "BlogPosting",
 		headline: p.title,
@@ -132,8 +135,18 @@ export function renderPost(p: Post): string {
 		dateModified: p.modified || p.date,
 		mainEntityOfPage: `${BASE}${path}`,
 		publisher: { "@type": "Organization", name: SITE, url: `${BASE}/` },
+		inLanguage: "ja",
+		author: { "@type": "Organization", name: SITE, url: `${BASE}/about/` },
 		...(p.eyecatch ? { image: `${BASE}/blog/img/${p.eyecatch}` } : {}),
-	};
+	}, {
+		"@context": "https://schema.org",
+		"@type": "BreadcrumbList",
+		itemListElement: [
+			{ "@type": "ListItem", position: 1, name: SITE, item: `${BASE}/` },
+			{ "@type": "ListItem", position: 2, name: "記事の一覧", item: `${BASE}/blog/` },
+			{ "@type": "ListItem", position: 3, name: p.title, item: `${BASE}${path}` },
+		],
+	}];
 	return layout({
 		title: p.title,
 		description: p.description,
